@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://tools.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#121212"
+    tools:context=".HomeActivity">
+
+    <ScrollView
+        android:id="@+id/scroll_lista"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:padding="16dp"
+        android:visibility="visible"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toTopOf="@id/zona_acciones">
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="🏢 Mis Edificios" android:textColor="#FFFFFF" android:textSize="22sp" android:textStyle="bold" android:layout_marginBottom="16dp"/>
+            <TextView android:id="@+id/txt_lista_edificios" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Presiona 'Cargar Lista' para ver tus registros..." android:textSize="16sp" android:textColor="#FFFFFF" />
+        </LinearLayout>
+    </ScrollView>
+
+    <ScrollView
+        android:id="@+id/scroll_formulario"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:padding="16dp"
+        android:visibility="gone"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toTopOf="@id/zona_acciones">
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="📝 Gestión de Edificio" android:textColor="#FFFFFF" android:textSize="20sp" android:textStyle="bold" android:layout_marginBottom="16dp"/>
+            <EditText android:id="@+id/et_nombre" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Nombre del edificio" android:textColorHint="#888888" android:textColor="#FFFFFF" android:layout_marginBottom="8dp"/>
+            <EditText android:id="@+id/et_metros" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Metros Cuadrados" android:inputType="numberDecimal" android:textColorHint="#888888" android:textColor="#FFFFFF" android:layout_marginBottom="8dp"/>
+            <EditText android:id="@+id/et_altura" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Altura (metros)" android:inputType="numberDecimal" android:textColorHint="#888888" android:textColor="#FFFFFF" android:layout_marginBottom="8dp"/>
+            <EditText android:id="@+id/et_pisos" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Número de Pisos" android:inputType="number" android:textColorHint="#888888" android:textColor="#FFFFFF" android:layout_marginBottom="8dp"/>
+            <EditText android:id="@+id/et_apartamentos" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Número de Apartamentos" android:inputType="number" android:textColorHint="#888888" android:textColor="#FFFFFF" android:layout_marginBottom="8dp"/>
+            <EditText android:id="@+id/et_oficinas" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Número de Oficinas" android:inputType="number" android:textColorHint="#888888" android:textColor="#FFFFFF" android:layout_marginBottom="8dp"/>
+            <EditText android:id="@+id/et_parqueadero" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Nombre del Parqueadero" android:textColorHint="#888888" android:textColor="#FFFFFF" android:layout_marginBottom="8dp"/>
+            <EditText android:id="@+id/et_piscinas" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Número de Piscinas" android:inputType="number" android:textColorHint="#888888" android:textColor="#FFFFFF" android:layout_marginBottom="8dp"/>
+            <EditText android:id="@+id/et_pais" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="País" android:textColorHint="#888888" android:textColor="#FFFFFF" android:layout_marginBottom="8dp"/>
+            <EditText android:id="@+id/et_departamento" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Departamento" android:textColorHint="#888888" android:textColor="#FFFFFF" android:layout_marginBottom="8dp"/>
+            <EditText android:id="@+id/et_ciudad" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Ciudad" android:textColorHint="#888888" android:textColor="#FFFFFF" android:layout_marginBottom="8dp"/>
+            <EditText android:id="@+id/et_ascensor" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="¿Tiene Ascensor? (true/false)" android:textColorHint="#888888" android:textColor="#FFFFFF" android:layout_marginBottom="8dp"/>
+            <EditText android:id="@+id/et_valor_admin" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="Valor Administración" android:inputType="numberDecimal" android:textColorHint="#888888" android:textColor="#FFFFFF" android:layout_marginBottom="8dp"/>
+            <EditText android:id="@+id/et_zona_social" android:layout_width="match_parent" android:layout_height="wrap_content" android:hint="¿Tiene Zona Social? (true/false)" android:textColorHint="#888888" android:textColor="#FFFFFF" android:layout_marginBottom="16dp"/>
+            <Button android:id="@+id/btn_guardar_nuevo" android:layout_width="match_parent" android:layout_height="60dp" android:text="💾 Guardar Edificio" android:backgroundTint="#4CAF50" android:layout_marginBottom="24dp"/>
+        </LinearLayout>
+    </ScrollView>
+
+    <LinearLayout
+        android:id="@+id/zona_acciones"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp"
+        android:background="#1F1F1F"
+        app:layout_constraintBottom_toBottomOf="parent">
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal">
+            <Button android:id="@+id/btn_crear" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Crear" />
+            <Button android:id="@+id/btn_editar" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Editar" android:layout_marginHorizontal="4dp"/>
+            <Button android:id="@+id/btn_borrar" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Borrar" />
+        </LinearLayout>
+        <Button android:id="@+id/btn_cargar_edificios" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:text="Cargar Lista de Edificios" />
+    </LinearLayout>
+</androidx.constraintlayout.widget.ConstraintLayout>
